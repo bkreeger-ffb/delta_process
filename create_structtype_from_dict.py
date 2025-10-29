@@ -45,21 +45,3 @@ def create_structtype_from_dict(data_dict):
 
     return StructType(fields)
 
-# Example usage:
-python_dict = {
-    "name": "Alice",
-    "age": 30,
-    "is_student": False,
-    "grades": [90, 85, 92],
-    "address": {
-        "street": "123 Main St",
-        "city": "Anytown"
-    },
-    "metadata": {
-        "tags": ["spark", "python"],
-        "version": 1.0
-    }
-}
-
-schema = create_structtype_from_dict(python_dict)
-print(schema)
